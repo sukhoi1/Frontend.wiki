@@ -1,1 +1,1 @@
-1. Directive transclusion is not intuitive and too complicated.
+1. Directive transclusion is not intuitive.
