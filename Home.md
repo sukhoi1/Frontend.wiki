@@ -6,3 +6,4 @@
 * angular 2
 * impressjs
 * lessjs
+* typescript
